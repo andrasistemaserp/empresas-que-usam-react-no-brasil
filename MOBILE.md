@@ -44,6 +44,10 @@ Para propor melhorias, basta abrir uma **[issue](https://github.com/react-brasil
 
 ## Empresas
 
+[3WFacoty.Tech! Fábrica de Software e SaaS](https://3wfactory.tech)
+Curitiba, PR
+React Native, Typescript, Context API, Hooks, Atomic Design, ESLint, Husky, Prettier, Zustand
+
 [Accenture](https://www.accenture.com/br-pt/careers/recife)
 São Paulo, SP - Recife, PE
 Redux, React Native
@@ -249,6 +253,11 @@ React-Native, Redux
 Recife, PE
 React-Native
 
+[CI&T](https://ciandt.com/)          
+Campinas - SP
+Redux, Mongo, Typescript, Redux , Styled, Next , Material UI, Firebase
+🏠 🏢
+
 [CITi](https://citi.org.br/)
 Recife, PE
 Redux, Mongo, Firebase
@@ -367,6 +376,10 @@ Flux, Jest, MobX, React Native, Redux
 
 [Diebold Nixdorf](https://www.dieboldnixdorf.com.br/)
 Indaiatuba, SP
+
+[Diel Energia](https://dielenergia.com)
+São Paulo, SP
+TypeScript, Styled Components
 
 [Digibee](https://www.digibee.com.br/)
 São Paulo, SP
@@ -665,6 +678,10 @@ Redux, Saga, Styled Components
 Recife, PE
 React Native, Redux, GraphQL, Apollo, Jest, Enzyme, Deck&#46;gl, Mapbox, Leaflet, Semantic-UI, Storybook, Webpack
 
+[Inboarding](https://www.inboarding.co/carreira)
+Joinville, SC
+Typescript, Material UI, Jest, Vitest            
+
 [Incentive-me](https://www.incentive-me.com/)
 Rio de Janeiro, RJ
 MobX, JSS, Jest, Webpack, Storybook
@@ -672,6 +689,10 @@ MobX, JSS, Jest, Webpack, Storybook
 [inDecks](https://indecks.online)
 Piracicaba, SP
 Redux, Material-UI, Webpack, Redux-Thunk, Jest, GraphQL
+
+[Influencer.Me](https://getinfluencer.me)
+Dourados, MS
+React Native, Redux, React-Router
 
 [Infracommerce](http://www.infracommerce.com.br/)
 São Paulo, SP
@@ -1098,6 +1119,11 @@ São Paulo, SP
 React Native, Redux
 🏠 🏢
 
+[Proansi Tecnologia](https://proansi.com.br/)
+São José do Rio Preto, SP
+React Native, Material-UI
+🏢
+
 [Proffer](https://proffer.com.br/)
 Rio de Janeiro, RJ
 🏠
@@ -1185,6 +1211,10 @@ Redux, Redux Thunk, React Native
 
 [Samba Tech](https://sambatech.com/)
 Belo Horizonte, MG
+
+[Stimper](https://www.stimper.com.br/)
+Brasília, DF
+Redux, React Router, Redux Form, React Native, Typescript, Styled Components
 
 [Sciensa](http://sciensa.com/)
 São Paulo, SP
@@ -1370,6 +1400,10 @@ Redux, Jest, Saga
 [TruckPag](https://www.truckpag.com.br/)
 Cascavél - PR
 JavaScript, TypeScript, React Query, Material-UI, Jest, Storybook
+
+[Trustly](https://br.trustly.com/)
+Vitória - ES
+React Native, Redux, Jest
 
 [UAUBox](https://uaubox.com.br/)
 Jundiaí - SP
